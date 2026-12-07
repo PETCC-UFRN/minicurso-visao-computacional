@@ -1,1 +1,7 @@
 jupyter-book>=2
+opencv-python
+numpy
+matplotlib
+
+# Opcional: sliders interativos durante a aula
+ipywidgets
